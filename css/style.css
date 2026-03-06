@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:  Arial, sans-serif;
+    background: linear-gradient(135deg, #74b9ff, #0984e3);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px; 
+}
+.container{
+    width: 100%;
+    max-width: 900px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+h1{
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2d3436;
+}
+.search{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+.search input{
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #dfe6e9;
+    font-size: 16px;
+}
+.search input:focus{
+    outline: none;
+    border-color: #0984e3;
+}
+.search button{
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #0984e3;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.search button:hover{
+    background-color: #0652dd;
+}
+
+#loading{
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #0984e3;
+}
+.hidden{
+    display: none;
+}
+
+#cities-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px, 1fr));
+    gap: 20px;
+}
+.city-card{
+    background: #f7f9fb;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease;
+}
+.city-card:hover{
+    transform: translateY(-5px);
+}
+.city-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.city-header img{
+    width: 50px;
+}
+.city-header h2{
+    font-size: 20px;
+    color: #2d3436;
+}
+.temp{
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #0984e3;
+}
+.forecast{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #636e72;
+    gap: 10px;
+}
+.day{
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    color: #fff;
+    padding: 12px 8px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: all 0.2s ease;
+}
+.day:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);;
+}
+.day p{
+    margin: 4px 0;
+    font-weight: 500;
+}
+
+@media (max-width:500px){
+    .search{
+        flex-direction: column;
+    }
+    .forecast{
+        flex-direction: column;
+        gap: 8px;
+    }
+}
